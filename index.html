@@ -1,0 +1,390 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Server Hub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #101610;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #17251a;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid #4caf50;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #58e65e;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover { color: #58e65e; }
+
+.hero {
+    min-height: 500px;
+    background:
+    linear-gradient(#0008,#000b),
+    url("https://images.unsplash.com/photo-1607513746994-51f730a44832?w=1800");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #45c653;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover { background: #32983d; }
+
+section {
+    padding: 60px 9%;
+}
+
+.title {
+    text-align: center;
+    color: #58e65e;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.about {
+    background: #18251a;
+    border-radius: 12px;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+.about h3 {
+    color: #58e65e;
+    margin: 15px 0 5px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.info-card {
+    background: #203224;
+    border: 1px solid #38563d;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+}
+
+.info-card h3 {
+    color: #58e65e;
+    margin-bottom: 12px;
+}
+
+.server {
+    background: #1c2a1f;
+    border: 1px solid #3a5540;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    transition: .3s;
+}
+
+.server:hover {
+    transform: translateY(-4px);
+    border-color: #58e65e;
+}
+
+.server.first {
+    border: 2px solid #58e65e;
+    background: #233c28;
+}
+
+.server h2 {
+    color: #65ed6b;
+    margin: 10px 0;
+}
+
+.server p {
+    color: #cbd5cc;
+    margin: 7px 0;
+}
+
+.badge {
+    background: #45c653;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.copy {
+    background: #45c653;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.copy:hover { background: #32983d; }
+
+.steps {
+    background: #1c2a1f;
+    padding: 30px;
+    border-radius: 12px;
+    line-height: 2;
+}
+
+.steps h3 {
+    color: #58e65e;
+}
+
+footer {
+    background: #17251a;
+    padding: 30px;
+    text-align: center;
+    color: #aaa;
+    border-top: 2px solid #45c653;
+}
+
+@media(max-width:650px) {
+    .hero h1 { font-size: 35px; }
+    header { justify-content: center; }
+    nav { text-align: center; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⛏ MINECRAFT HUB</div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#about">О проекте</a>
+        <a href="#servers">Сервера</a>
+        <a href="#start">Как играть</a>
+    </nav>
+</header>
+
+<!-- ГЛАВНОЕ МЕНЮ -->
+
+<div class="hero" id="home">
+    <div>
+        <h1>MINECRAFT SERVER HUB</h1>
+        <p>Лучшие Minecraft сервера для игры с друзьями!</p>
+        <a href="#servers" class="btn">ВЫБРАТЬ СЕРВЕР</a>
+    </div>
+</div>
+
+<!-- ИНФОРМАЦИЯ -->
+
+<section id="about">
+
+<h2 class="title">О НАШЕМ ПРОЕКТЕ</h2>
+
+<div class="about">
+
+<h3>Добро пожаловать!</h3>
+
+<p>
+Minecraft Server Hub — это каталог серверов Minecraft,
+где ты можешь найти интересные места для игры,
+познакомиться с другими игроками и построить
+собственный мир вместе с друзьями.
+</p>
+
+<h3>Какая версия нужна?</h3>
+
+<p>
+Для основного сервера YASHEBEDEBE нужна
+Minecraft Java Edition версии 1.16.5.
+</p>
+
+<h3>Какой загрузчик использовать?</h3>
+
+<p>
+Forge 1.16.5 или Forge OptiFine 1.16.5.
+Рекомендуется использовать сборку модов,
+совместимую с сервером.
+</p>
+
+<h3>Что понадобится?</h3>
+
+<p>
+• Компьютер с Minecraft Java Edition.<br>
+• Версия игры 1.16.5.<br>
+• Forge или Forge OptiFine.<br>
+• Стабильное интернет-соединение.<br>
+• IP выбранного сервера.
+</p>
+
+</div>
+
+<div class="info-grid">
+
+    <div class="info-card">
+        <h3>🎮 Версия игры</h3>
+        <p>Java Edition</p>
+        <p>1.16.5</p>
+    </div>
+
+    <div class="info-card">
+        <h3>⚙ Загрузчик</h3>
+        <p>Forge</p>
+        <p>Forge OptiFine</p>
+    </div>
+
+    <div class="info-card">
+        <h3>🌍 Мультиплеер</h3>
+        <p>Играй вместе</p>
+        <p>со своими друзьями</p>
+    </div>
+
+</div>
+</section>
+
+<!-- СПИСОК СЕРВЕРОВ -->
+
+<section id="servers">
+
+<h2 class="title">🏆 ЛУЧШИЕ СЕРВЕРА</h2>
+
+<div class="server first">
+    <div>
+        <span class="badge">★ TOP 1</span>
+        <h2>YASHEBEDEBE</h2>
+        <p>IP: yashebedebe.aternos.me</p>
+        <p>Версия: 1.16.5</p>
+        <p>Загрузчик: Forge / Forge OptiFine</p>
+        <p>Режим: Выживание</p>
+    </div>
+    <button class="copy" onclick="copyIP('yashebedebe.aternos.me')">
+        КОПИРОВАТЬ IP
+    </button>
+</div>
+
+<div class="server">
+    <div>
+        <span class="badge">TOP 2</span>
+        <h2>BLOCK WORLD</h2>
+        <p>IP: blockworld.example.com</p>
+        <p>Версия: 1.16.5</p>
+        <p>Загрузчик: Forge</p>
+        <p>Режим: Выживание / Строительство</p>
+    </div>
+    <button class="copy" onclick="copyIP('blockworld.example.com')">
+        КОПИРОВАТЬ IP
+    </button>
+</div>
+
+<div class="server">
+    <div>
+        <span class="badge">TOP 3</span>
+        <h2>CUBE ADVENTURE</h2>
+        <p>IP: cubeadventure.example.com</p>
+        <p>Версия: 1.16.5</p>
+        <p>Загрузчик: Forge</p>
+        <p>Режим: Приключения</p>
+    </div>
+    <button class="copy" onclick="copyIP('cubeadventure.example.com')">
+        КОПИРОВАТЬ IP
+    </button>
+</div>
+
+</section>
+
+<!-- КАК НАЧАТЬ ИГРАТЬ -->
+
+<section id="start">
+
+<h2 class="title">КАК НАЧАТЬ ИГРАТЬ?</h2>
+
+<div class="steps">
+
+<h3>Инструкция для новичков</h3>
+
+1. Установи Minecraft Java Edition.<br>
+2. Установи Forge 1.16.5 или Forge OptiFine 1.16.5.<br>
+3. Запусти игру с нужным профилем.<br>
+4. Открой раздел «Сетевая игра».<br>
+5. Нажми «Добавить сервер».<br>
+6. Введи IP выбранного сервера.<br>
+7. Нажми «Готово» и подключись!
+
+<p style="color:#58e65e;margin-top:15px;">
+Важно: дополнительные моды должны соответствовать требованиям конкретного сервера.
+</p>
+
+</div>
+</section>
+
+<footer>
+    <p>© 2026 MINECRAFT SERVER HUB</p>
+    <p>Неофициальный каталог Minecraft серверов</p>
+</footer>
+
+<script>
+function copyIP(ip) {
+    navigator.clipboard.writeText(ip)
+    .then(() => alert("IP скопирован: " + ip))
+    .catch(() => alert("Не удалось скопировать IP"));
+}
+</script>
+
+</body>
+</html>
